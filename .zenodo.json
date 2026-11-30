@@ -1,0 +1,33 @@
+{
+  "title": "OncoAtlas: Precision Oncology Atlas — Scientific Documentation and Map Directory",
+  "description": "OncoAtlas is an independently developed precision oncology knowledge platform integrating molecular oncology, genomic biomarkers, targeted therapies, immunotherapies, clinical trial evidence, mechanisms of action and translational research. This release contains the scientific methodology, map directory and citation metadata for the platform available at https://onco-atlas.com.",
+  "creators": [
+    {
+      "name": "Kashkoulinejad Kouhi, Tahereh",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "softwaredocumentation",
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "closed",
+  "keywords": [
+    "Precision oncology",
+    "Cancer genomics",
+    "Molecular oncology",
+    "Predictive biomarkers",
+    "Targeted therapies",
+    "Immunotherapy",
+    "Clinical trials",
+    "Translational research",
+    "Bioinformatics",
+    "OncoAtlas"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://onco-atlas.com",
+      "relation": "documents"
+    }
+  ]
+}
