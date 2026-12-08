@@ -4,6 +4,20 @@
 
 🌐 Official website: https://onco-atlas.com
 
+## Author
+
+**Tahereh Kashkoulinejad Kouhi, PhD**
+
+Molecular Biology Scientist | Precision Oncology Researcher
+
+Founder and Developer of OncoAtlas
+
+- Affiliation: Monarch Precision Oncology (MPO)
+- Website: https://onco-atlas.com
+- DOI: https://doi.org/10.5281/zenodo.24671215
+- ORCID: https://orcid.org/https://orcid.org/0000-0001-5789-0321
+
+
 ## About OncoAtlas
 
 OncoAtlas is an independently developed precision oncology knowledge platform integrating molecular oncology, genomic alterations, predictive biomarkers, targeted therapies, immunotherapies, clinical trial evidence and translational research.
