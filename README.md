@@ -15,7 +15,7 @@ Founder and Developer of OncoAtlas
 - Affiliation: Monarch Precision Oncology (MPO)
 - Website: https://onco-atlas.com
 - DOI: https://doi.org/10.5281/zenodo.24671215
-- ORCID: https://orcid.org/https://orcid.org/0000-0001-5789-0321
+- ORCID: https://orcid.org/https://orcid.org/0000-0001-5404-3709
 
 
 ## About OncoAtlas
